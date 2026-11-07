@@ -1,6 +1,6 @@
 /* -=-= User Popouts =-=- */
 /* Avatar */
-.avatarHoverTarget_f89da9 ._44b0c28be7879b7b-wrapper svg {
+.avatarHoverTarget_f89da9 .wrapper_XpIUHy svg {
 		width: 150px !important;
 		height: 150px !important;
 		image-rendering: pixelated;
@@ -98,38 +98,38 @@
 }
 
 /* Media Playback/Activity */
-#app-mount .activityProfile_c1d9fd ._2ef4989efde1f4e4-activityName,
-#app-mount .activityProfile_c1d9fd ._2ef4989efde1f4e4-content,
-#app-mount .activityProfile_c1d9fd ._2ef4989efde1f4e4-details,
-#app-mount .activityProfile_c1d9fd ._2ef4989efde1f4e4-name,
-#app-mount .activityProfile_c1d9fd ._2ef4989efde1f4e4-nameNormal,
-#app-mount .activityProfile_c1d9fd ._2ef4989efde1f4e4-nameWrap,
-#app-mount .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-activityName,
-#app-mount .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-content,
-#app-mount .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-details,
-#app-mount .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-name,
-#app-mount .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-nameNormal,
-#app-mount .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-nameWrap,
-#app-mount .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-activityName,
-#app-mount .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-content,
-#app-mount .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-details,
-#app-mount .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-name,
-#app-mount .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-nameNormal,
-#app-mount .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-nameWrap {
+#app-mount .activityProfile_c1d9fd .activityName_ZbIvmP,
+#app-mount .activityProfile_c1d9fd .content_ZbIvmP,
+#app-mount .activityProfile_c1d9fd .details_ZbIvmP,
+#app-mount .activityProfile_c1d9fd .name_ZbIvmP,
+#app-mount .activityProfile_c1d9fd .nameNormal_ZbIvmP,
+#app-mount .activityProfile_c1d9fd .nameWrap_ZbIvmP,
+#app-mount .activityUserPopout_c1d9fd .activityName_ZbIvmP,
+#app-mount .activityUserPopout_c1d9fd .content_ZbIvmP,
+#app-mount .activityUserPopout_c1d9fd .details_ZbIvmP,
+#app-mount .activityUserPopout_c1d9fd .name_ZbIvmP,
+#app-mount .activityUserPopout_c1d9fd .nameNormal_ZbIvmP,
+#app-mount .activityUserPopout_c1d9fd .nameWrap_ZbIvmP,
+#app-mount .activityUserPopoutV2_c1d9fd .activityName_ZbIvmP,
+#app-mount .activityUserPopoutV2_c1d9fd .content_ZbIvmP,
+#app-mount .activityUserPopoutV2_c1d9fd .details_ZbIvmP,
+#app-mount .activityUserPopoutV2_c1d9fd .name_ZbIvmP,
+#app-mount .activityUserPopoutV2_c1d9fd .nameNormal_ZbIvmP,
+#app-mount .activityUserPopoutV2_c1d9fd .nameWrap_ZbIvmP {
 		color: rgba(var(--AccentColor), 1);
 }
-#app-mount ._2ef4989efde1f4e4-headerText {
+#app-mount .headerText_ZbIvmP {
 		color: rgba(var(--AccentColor), 1);
 }
-.c8b06d02ca1314f9-text {
+.text_5Hv024 {
 		font-weight: 600;
 		color: rgba(var(--AccentColor), 1) !important;
 }
-.c8b06d02ca1314f9-barInner {
+.barInner_5Hv024 {
 		background-color: rgba(var(--AccentColor), 1) !important;
 		min-width: 5px;
 }
-.c8b06d02ca1314f9-bar {
+.bar_5Hv024 {
 		background-color: rgba(var(--SecondaryBG));
 		height: 5px;
 		margin-bottom: 5px;
@@ -150,7 +150,7 @@
 }
 
 /* Roles */
-.dfa8b6b94cddb191-role {
+.role_dfa8b6 {
 		font-weight: 600;
 		background: rgba(var(--PrimaryBG)) !important;
 		height: 20px;
@@ -158,15 +158,15 @@
 		padding: 0;
 		border: 1px solid rgba(var(--AccentColor), 1) !important;
 }
-.dfa8b6b94cddb191-role>:first-child {
+.role_dfa8b6>:first-child {
     margin-right: 5px;
     margin-left: 2px;
 }
-._48c1c0768f2a2421-actionButton {
+.actionButton_nie4FD {
 		color: #555;
 		width: 20px;
 }
-._48c1c0768f2a2421-addButtonIcon {
+.addButtonIcon_nie4FD {
 		cursor: crosshair;
 		width: 20px;
 		height: 20px;
@@ -233,7 +233,7 @@
 .popoutBannerPremium-2RvDNZ {
 	height: 135px;
 }
-._48c1c0768f2a2421-roleName {
+.roleName_nie4FD {
 	font-weight: 500;
 	color: rgba(var(--AccentColor), 1);;
 }
@@ -258,11 +258,11 @@
     background: rgba(var(--AccentColor), 1);;
 }
 
-/*._44b0c28be7879b7b-avatar[src*="https://cdn.discordapp.com/avatar-decoration"] {
+/*.avatar_XpIUHy[src*="https://cdn.discordapp.com/avatar-decoration"] {
     display: none;
 }*/
 
-._5be3ef42f92174b2-body {
+.body_NOlkhE {
     padding: 0 10px 5px;
     gap: 5px;
 }
@@ -274,7 +274,7 @@
     background: transparent;
 }
 
-.userPopoutInner_c69a7b ._8061a5f9dbf6d829-container {
+.userPopoutInner_c69a7b .container_IqWmhA {
     position: absolute;
     top: -140px;
     margin: 0;
@@ -282,17 +282,17 @@
     background: rgba(var(--SecondaryBG), 0.75);
     border: none;
 }
-._5be3ef42f92174b2-body {
+.body_NOlkhE {
   overflow: visible !important;
 }
-._5be3ef42f92174b2-header {
+.header_NOlkhE {
   z-index: 0;
 }
 .bannerSVGWrapper_b32cc2 {
     z-index: 0;
 	min-height: 125px !important;
 }
-._63ed30c16c7151f2-container {
+.container__63ed3 {
   z-index: 9000;
 }
 
@@ -313,7 +313,7 @@
     padding: 5px;
 		top: -55px;
 }
-.ab86098b36386ff7-statusText {
+.statusText_rmCN9_ {
     display: inline-block;
     color: rgba(var(--AccentColor), 1);
 }
@@ -340,7 +340,7 @@
     width: 350px;
 }
 
-.statusBubbleWithTextPadding_af9888 .ab86098b36386ff7-content {
+.statusBubbleWithTextPadding_af9888 .content_rmCN9_ {
     font-size: 14px;
 		overflow: unset;
 		word-wrap: unset;

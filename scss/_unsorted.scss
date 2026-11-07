@@ -8,7 +8,7 @@
 		color: rgba(var(--AccentColor), 1);
 }
 
-._9293f6b2fc12398a-icon {
+.icon_ybUK7Z {
 		color: rgba(var(--AccentColor), 1) !important;
 }
 
@@ -23,7 +23,7 @@
 		background-color: rgba(var(--AccentColor), 1);
 }
 
-._160d8e55254637e5-app button {
+.app_QbT-Jy button {
 		color: rgba(var(--AccentColor), 1);
 		cursor: crosshair;
 }
@@ -83,32 +83,32 @@
 }
 
 // no there's no new unreads shoo
-._7aaec78b97ff00f7-container {
+.container_t1P8Sn {
     display: none;
 }
-.ef3116c2da186559-unreadMentionsIndicatorBottom {
+.unreadMentionsIndicatorBottom_5dqHTG {
     display: none;
 }
 
-.f5f93a5c4078d63c-descriptionClamp:not(.faa96b2163f6a142-headerText .f5f93a5c4078d63c-descriptionClamp) {
+.descriptionClamp_BcddaK:not(.headerText_SOY5H6 .descriptionClamp_BcddaK) {
   -webkit-line-clamp: unset;
   max-height: 400px;
 }
-.f5f93a5c4078d63c-viewFullBio{display: none;
+.viewFullBio_BcddaK{display: none;
 }
 
 /* nuke activities in server tooltips */
-.b1f768426adf64d9-row+.b1f768426adf64d9-row {
+.row__-eZlF+.row__-eZlF {
     display: none;
 }
 
 /* nuke voice chat popups */
-._4e30a003110eaaf1-container, ._6da2d8abf659f945-streamPreview, .popout__7fe3a {
+.container_VYP6oe, .streamPreview__6da2d, .popout__7fe3a {
     display: none;
 }
 
 /* activity names */
-.activityUserPopout_c1d9fd ._2ef4989efde1f4e4-content, .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-name, .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-details, .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-activityName, .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-nameNormal, .activityUserPopout_c1d9fd ._2ef4989efde1f4e4-nameWrap, .activityProfile_c1d9fd ._2ef4989efde1f4e4-content, .activityProfile_c1d9fd ._2ef4989efde1f4e4-name, .activityProfile_c1d9fd ._2ef4989efde1f4e4-details, .activityProfile_c1d9fd ._2ef4989efde1f4e4-activityName, .activityProfile_c1d9fd ._2ef4989efde1f4e4-nameNormal, .activityProfile_c1d9fd ._2ef4989efde1f4e4-nameWrap, .activityProfileV2_c1d9fd ._2ef4989efde1f4e4-content, .activityProfileV2_c1d9fd ._2ef4989efde1f4e4-name, .activityProfileV2_c1d9fd ._2ef4989efde1f4e4-details, .activityProfileV2_c1d9fd ._2ef4989efde1f4e4-activityName, .activityProfileV2_c1d9fd ._2ef4989efde1f4e4-nameNormal, .activityProfileV2_c1d9fd ._2ef4989efde1f4e4-nameWrap, .activitySimplifiedProfile_c1d9fd ._2ef4989efde1f4e4-content, .activitySimplifiedProfile_c1d9fd ._2ef4989efde1f4e4-name, .activitySimplifiedProfile_c1d9fd ._2ef4989efde1f4e4-details, .activitySimplifiedProfile_c1d9fd ._2ef4989efde1f4e4-activityName, .activitySimplifiedProfile_c1d9fd ._2ef4989efde1f4e4-nameNormal, .activitySimplifiedProfile_c1d9fd ._2ef4989efde1f4e4-nameWrap, .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-content, .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-name, .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-details, .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-activityName, .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-nameNormal, .activityUserPopoutV2_c1d9fd ._2ef4989efde1f4e4-nameWrap, .activityBiteSizePopout_c1d9fd ._2ef4989efde1f4e4-content, .activityBiteSizePopout_c1d9fd ._2ef4989efde1f4e4-name, .activityBiteSizePopout_c1d9fd ._2ef4989efde1f4e4-details, .activityBiteSizePopout_c1d9fd ._2ef4989efde1f4e4-activityName, .activityBiteSizePopout_c1d9fd ._2ef4989efde1f4e4-nameNormal, .activityBiteSizePopout_c1d9fd ._2ef4989efde1f4e4-nameWrap {
+.activityUserPopout_c1d9fd .content_ZbIvmP, .activityUserPopout_c1d9fd .name_ZbIvmP, .activityUserPopout_c1d9fd .details_ZbIvmP, .activityUserPopout_c1d9fd .activityName_ZbIvmP, .activityUserPopout_c1d9fd .nameNormal_ZbIvmP, .activityUserPopout_c1d9fd .nameWrap_ZbIvmP, .activityProfile_c1d9fd .content_ZbIvmP, .activityProfile_c1d9fd .name_ZbIvmP, .activityProfile_c1d9fd .details_ZbIvmP, .activityProfile_c1d9fd .activityName_ZbIvmP, .activityProfile_c1d9fd .nameNormal_ZbIvmP, .activityProfile_c1d9fd .nameWrap_ZbIvmP, .activityProfileV2_c1d9fd .content_ZbIvmP, .activityProfileV2_c1d9fd .name_ZbIvmP, .activityProfileV2_c1d9fd .details_ZbIvmP, .activityProfileV2_c1d9fd .activityName_ZbIvmP, .activityProfileV2_c1d9fd .nameNormal_ZbIvmP, .activityProfileV2_c1d9fd .nameWrap_ZbIvmP, .activitySimplifiedProfile_c1d9fd .content_ZbIvmP, .activitySimplifiedProfile_c1d9fd .name_ZbIvmP, .activitySimplifiedProfile_c1d9fd .details_ZbIvmP, .activitySimplifiedProfile_c1d9fd .activityName_ZbIvmP, .activitySimplifiedProfile_c1d9fd .nameNormal_ZbIvmP, .activitySimplifiedProfile_c1d9fd .nameWrap_ZbIvmP, .activityUserPopoutV2_c1d9fd .content_ZbIvmP, .activityUserPopoutV2_c1d9fd .name_ZbIvmP, .activityUserPopoutV2_c1d9fd .details_ZbIvmP, .activityUserPopoutV2_c1d9fd .activityName_ZbIvmP, .activityUserPopoutV2_c1d9fd .nameNormal_ZbIvmP, .activityUserPopoutV2_c1d9fd .nameWrap_ZbIvmP, .activityBiteSizePopout_c1d9fd .content_ZbIvmP, .activityBiteSizePopout_c1d9fd .name_ZbIvmP, .activityBiteSizePopout_c1d9fd .details_ZbIvmP, .activityBiteSizePopout_c1d9fd .activityName_ZbIvmP, .activityBiteSizePopout_c1d9fd .nameNormal_ZbIvmP, .activityBiteSizePopout_c1d9fd .nameWrap_ZbIvmP {
     color: rgba(var(--AccentColor), 1);
 		text-decoration: none;
 }
@@ -118,33 +118,33 @@
 }
 
 /* Voice Messages */
-.a8e786485f0c32f8-container {
+.container_seLrDE {
     background: rgba(var(--AccentColor), 0.25);
     padding: 10px;
 		border: 2px dashed rgba(var(--AccentColor), 0.25);
 }
-.a8e786485f0c32f8-ripple {
+.ripple_seLrDE {
     background: rgba(var(--AccentColor), 0.75) !important;
 }
-.a8e786485f0c32f8-playing .a8e786485f0c32f8-playButtonContainer {
+.playing_seLrDE .playButtonContainer_seLrDE {
     cursor: crosshair;
     background: rgba(var(--PrimaryBG));
 }
-#app-mount .a8e786485f0c32f8-container:not(.a8e786485f0c32f8-playing) .a8e786485f0c32f8-playButtonContainer {
+#app-mount .container_seLrDE:not(.playing_seLrDE) .playButtonContainer_seLrDE {
 	background: rgba(var(--AccentColor), 1) !important;
 }
-.a8e786485f0c32f8-playIcon {
+.playIcon_seLrDE {
 		color: rgba(var(--PrimaryBG)) !important;
 }
-.a8e786485f0c32f8-playing .a8e786485f0c32f8-playIcon {
+.playing_seLrDE .playIcon_seLrDE {
 		color: rgba(var(--AccentColor), 1) !important;
 }
-.a8e786485f0c32f8-playing .a8e786485f0c32f8-duration {
+.playing_seLrDE .duration_seLrDE {
     color: rgba(var(--PrimaryBG));
 		font-weight: 600;
 }
 
-#app-mount .a8e786485f0c32f8-waveform, #app-mount ._0efdfb6af797c2b2-canvas {
+#app-mount .waveform_seLrDE, #app-mount .canvas_CNmkpo {
     color: rgba(var(--AccentColor), 1) !important;
 }
 
@@ -159,33 +159,33 @@ span[class*="timestampInline_"] {
 
 /* Title Bar Killer */
 /*.visual-refresh {
-div._5e434347c823b592-page {
-&:not(:has(> div.f75fb00fb7356cbe-chat)) {
+div.page_pog62O {
+&:not(:has(> div.chat_z_gUBg)) {
 }}
-div._5e434347c823b592-base {
+div.base_pog62O {
 grid-template-rows: [top] 0 [titleBarEnd] min-content [noticeEnd] 1fr [contentEnd] min-content [end];
-.div.bfe55a0aaaf62375-videoControls .bfe55a0aaaf62375-topControls {
+.div.videoControls_rTsZa_ .topControls_rTsZa_ {
 z-index: -1;
 }}}*/
 
 /* "Activity" bar killer */
-//._095fe51feb41b3bb-headerContainer {
+//.headerContainer_HxSvbL {
 //		display: none;
 //}
 
 /* Input Fields */
-._0ed4fc708cdbac0d-input {
+.input_b-mzk1 {
     border: none;
 		border-bottom: 1px solid rgba(var(--AccentColor), 0.75);
     height: 35px;
     padding: 5px;
 		transition: none;
 }
-._0ed4fc708cdbac0d-input:hover {
+.input_b-mzk1:hover {
     border: none;
 		border-bottom: 1px solid rgba(var(--AccentColor), 1);
 }
 
-.align-chat-input .e131a99484292a19-connection {
+.align-chat-input .connection_9U6LUN {
     height: 50px;
 }

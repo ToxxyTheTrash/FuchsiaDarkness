@@ -1,5 +1,5 @@
 /* Title bar and window buttons */
-._421edea01cb52e16-typeWindows {
+.typeWindows_gnMEnp {
 		height: 0;
 		margin-top: 0;
 		position: absolute;
@@ -7,13 +7,13 @@
 		left: 0;
 		width: 100%;
 }
-.c38106a3f0c3ca76-bar {
+.bar_3zSH5d {
     gap: 0;
     min-height: 0;
 		height: 5px;
     padding: 0;
 }
-#app-mount ._421edea01cb52e16-titleBar:after {
+#app-mount .titleBar_gnMEnp:after {
 		content: "";
 		position: relative;
 		height: 10px;
@@ -22,7 +22,7 @@
 		left: -120px;
 		-webkit-app-region: drag;
 }
-.c38106a3f0c3ca76-winButtons {
+.winButtons_3zSH5d {
 		position: relative;
 		right: 15px;
 		height: 25px;
@@ -33,19 +33,19 @@
 		background: rgba(var(--TetriaryBG)) !important;
 		color: rgba(var(--AccentColor), 1);
 }
-.c38106a3f0c3ca76-winButtons .c38106a3f0c3ca76-winButtonMinMax {
+.winButtons_3zSH5d .winButtonMinMax_3zSH5d {
 		 color: rgba(var(--AccentColor), 1);
 		 background: rgba(var(--TetriaryBG));
 }
-.c38106a3f0c3ca76-winButtons .c38106a3f0c3ca76-winButtonMinMax[aria-label^="Minimize"]:hover {
+.winButtons_3zSH5d .winButtonMinMax_3zSH5d[aria-label^="Minimize"]:hover {
 		 color: rgba(var(--AccentColor), 1);
 		 background: rgba(var(--AccentColor), 0.25);
 }
-.c38106a3f0c3ca76-winButtons .c38106a3f0c3ca76-winButtonMinMax[aria-label^="Maximize"]:hover {
+.winButtons_3zSH5d .winButtonMinMax_3zSH5d[aria-label^="Maximize"]:hover {
 		 color: rgba(var(--AccentColor), 1);
 		 background: rgba(var(--AccentColor), 0.25);
 }
-.c38106a3f0c3ca76-winButtonsWithDivider:before {
+.winButtonsWithDivider_3zSH5d:before {
     display: none;
 }
 .colorNotification-24Qhr6 {

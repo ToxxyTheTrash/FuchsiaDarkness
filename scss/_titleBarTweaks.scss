@@ -5,68 +5,68 @@
     --vr-header-snippet-button-padding: 0;
     --vr-header-snippet-winbuttons: flex;
 
-    div.f75fb00fb7356cbe-chat:not(.f75fb00fb7356cbe-threadSidebarOpen),
-    main._133bf5eea8e33a34-container,
-    div._01ae244280823725-chatLayerWrapper {
-        & section._9293f6b2fc12398a-container {
+    div.chat_z_gUBg:not(.threadSidebarOpen_z_gUBg),
+    main.container_zrUwGA,
+    div.chatLayerWrapper_FrbQJp {
+        & section.container_ybUK7Z {
             padding-right: var(--vr-header-snippet-space);
         }
     }
 
-    div._8a7fc664acf53af6-headerBar._8a7fc664acf53af6-overlay {
+    div.headerBar_Y0eJLL.overlay_Y0eJLL {
         padding-right: var(--vr-header-snippet-space);
 
-        & ._65d410cfafd026bc-tab,
-        & ._1ac1c54c56e5807c-searchBar {
+        & .tab_uP9HND,
+        & .searchBar_B1ffsk {
             -webkit-app-region: no-drag;
         }
     }
 
-    div.bfe55a0aaaf62375-videoControls div._495084e7a0006942-subtitleContainer {
+    div.videoControls_rTsZa_ div.subtitleContainer_neq5ug {
         padding-right: calc(var(--vr-header-snippet-space) - 20px);
 
-        & ._9293f6b2fc12398a-toolbar {
+        & .toolbar_ybUK7Z {
             -webkit-app-region: no-drag;
         }
     }
 
-    div._5e434347c823b592-page {
-        &:not(:has(> div.f75fb00fb7356cbe-chat)) {
+    div.page_pog62O {
+        &:not(:has(> div.chat_z_gUBg)) {
             anchor-name: --vr-header-snippet;
         }
 
-        & > div.f75fb00fb7356cbe-chat {
+        & > div.chat_z_gUBg {
             anchor-name: --vr-header-snippet;
         }
     }
 
-    .c38106a3f0c3ca76-winButtons {
+    .winButtons_3zSH5d {
         display: var(--vr-header-snippet-winbuttons);
     }
 
-    div._5e434347c823b592-base {
+    div.base_pog62O {
         grid-template-rows: [top] 0 [titleBarEnd] min-content [noticeEnd] 1fr [contentEnd] min-content [end];
 
-        &:has(div.c38106a3f0c3ca76-bar > div.c38106a3f0c3ca76-trailing ._496769951eb140fe-updateIconForeground) {
-            & div.f75fb00fb7356cbe-chat,
-            & div.f75fb00fb7356cbe-subtitleContainer,
-            & main._133bf5eea8e33a34-container,
-            & div._01ae244280823725-chatLayerWrapper {
-                & section._9293f6b2fc12398a-container {
+        &:has(div.bar_3zSH5d > div.trailing_3zSH5d .updateIconForeground__49676) {
+            & div.chat_z_gUBg,
+            & div.subtitleContainer_z_gUBg,
+            & main.container_zrUwGA,
+            & div.chatLayerWrapper_FrbQJp {
+                & section.container_ybUK7Z {
                     padding-right: calc(var(--vr-header-snippet-space) + 50px);
                 }
             }
 
-            & div.bfe55a0aaaf62375-videoControls .bfe55a0aaaf62375-topControls div._9293f6b2fc12398a-toolbar {
+            & div.videoControls_rTsZa_ .topControls_rTsZa_ div.toolbar_ybUK7Z {
                 margin-right: calc(var(--vr-header-snippet-space) + 30px) !important;
             }
         }
 
-        & > div._5e434347c823b592-content {
+        & > div.content_pog62O {
             z-index: 0;
         }
 
-        & > div.c38106a3f0c3ca76-bar {
+        & > div.bar_3zSH5d {
             position: absolute;
             position-anchor: --vr-header-snippet;
             top: var(--vr-header-snippet-top);
@@ -74,70 +74,70 @@
             width: anchor-size(width);
             padding: 0 var(--vr-header-snippet-button-padding) 0 0;
 
-            & > .c38106a3f0c3ca76-title {
+            & > .title_3zSH5d {
                 display: none;
             }
         }
 
-        &:has(> ._6e2b9359c6f84cfd-notice) {
-            & > div.c38106a3f0c3ca76-bar {
+        &:has(> .notice_Q02kKo) {
+            & > div.bar_3zSH5d {
                 top: anchor(top);
             }
         }
 
-        & div.c38106a3f0c3ca76-trailing {
+        & div.trailing_3zSH5d {
             background: none;
             border: none;
             height: var(--custom-channel-header-height);
         }
 
-        &:has(.f75fb00fb7356cbe-threadSidebarOpen.f75fb00fb7356cbe-threadSidebarFloating) > .c38106a3f0c3ca76-bar {
+        &:has(.threadSidebarOpen_z_gUBg.threadSidebarFloating_z_gUBg) > .bar_3zSH5d {
             z-index: 0;
         }
     }
 
-    :not(:has(div._5e434347c823b592-page > div.f75fb00fb7356cbe-chat)) div._5e434347c823b592-base > div.c38106a3f0c3ca76-bar {
+    :not(:has(div.page_pog62O > div.chat_z_gUBg)) div.base_pog62O > div.bar_3zSH5d {
         right: 0 !important;
     }
 
-    ul[data-list-id="guildsnav"] > div.ef3116c2da186559-itemsContainer > div.dbd2630aec71879b-stack {
+    ul[data-list-id="guildsnav"] > div.itemsContainer_ef3116 > div.stack_TWWX0S {
         margin-top: var(--vr-header-snippet-server-padding);
     }
 
-    section._8067953d83f4b8a8-headerBar,
-    section._0b56311ebc6682e2-header div._9293f6b2fc12398a-toolbar,
-    section.c791b281f2fedc32-header div._9293f6b2fc12398a-toolbar,
-    section.c791b281f2fedc32-header div._9293f6b2fc12398a-children,
-    :not(.bfe55a0aaaf62375-videoControls) div._6ec1a06139ec3b27-topic {
+    section.headerBar_ViLURN,
+    section.header_xTP3zy div.toolbar_ybUK7Z,
+    section.header_zjGJlN div.toolbar_ybUK7Z,
+    section.header_zjGJlN div.children_ybUK7Z,
+    :not(.videoControls_rTsZa_) div.topic_pVbL3l {
         -webkit-app-region: no-drag;
     }
 
-    ._6db1d32c47b6ad72-shop section.showToolbar__9293f {
+    .shop_Mqg79R section.showToolbar__9293f {
         padding-right: var(--vr-header-snippet-space);
 
-        ._8067953d83f4b8a8-balanceWidgetMenu {
+        .balanceWidgetMenu__80679 {
             margin-right: 0;
         }
     }
 
-    .div.bfe55a0aaaf62375-videoControls .bfe55a0aaaf62375-topControls {
+    .div.videoControls_rTsZa_ .topControls_rTsZa_ {
         z-index: -1;
     }
 
-    ._656be05658eed04d-profileThemedContainer ._34940b51cd19b69f-topRow {
+    .profileThemedContainer_MLLsfk .topRow_ebzPvR {
         align-items: end;
         padding-bottom: 0;
 
-        & ._34940b51cd19b69f-closeAction {
+        & .closeAction_ebzPvR {
             -webkit-app-region: no-drag;
         }
 
-        & ._34940b51cd19b69f-memberNameContainer {
+        & .memberNameContainer_ebzPvR {
             padding-bottom: 12px;
         }
     }
 }
 
-.visual-refresh div._5e434347c823b592-base div.c38106a3f0c3ca76-trailing {
+.visual-refresh div.base_pog62O div.trailing_3zSH5d {
     display: none !important;
 }
